@@ -1,12 +1,39 @@
 {
   "redirects": [
-    { "source": "/auditoria/:report", "destination": "/auditoria/:report/index.html", "permanent": false }
+    {
+      "source": "/auditoria/toro-abogados/",
+      "destination": "/auditoria/toro-abogados/index.html",
+      "permanent": false
+    },
+    {
+      "source": "/auditoria/:report",
+      "destination": "/auditoria/:report/index.html",
+      "permanent": false
+    }
   ],
   "rewrites": [
-    { "source": "/auditoria/:report/recursos/:asset", "destination": "/api/private-report?report=:report&asset=:asset" },
-    { "source": "/auditoria/:report/:page", "destination": "/api/private-report?report=:report&page=:page" }
+    {
+      "source": "/auditoria/:report/recursos/:asset",
+      "destination": "/api/private-report?report=:report&asset=:asset"
+    },
+    {
+      "source": "/auditoria/:report/:page",
+      "destination": "/api/private-report?report=:report&page=:page"
+    }
   ],
   "headers": [
-    { "source": "/auditoria/:path*", "headers": [ { "key": "X-Robots-Tag", "value": "noindex, nofollow, noarchive" }, { "key": "Cache-Control", "value": "private, no-store, max-age=0" } ] }
+    {
+      "source": "/auditoria/:path*",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "private, no-store, max-age=0"
+        }
+      ]
+    }
   ]
 }
