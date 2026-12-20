@@ -2,9 +2,10 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
+  <link rel="canonical" href="https://www.musaarradi.es/blog.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Lab — Musa Arradi · Technical SEO & AI Search</title>
-  <meta name="description" content="Artículos sobre SEO técnico, AI Search (GEO / AEO) y automatización de workflows. Por Musa Arradi, Technical SEO & AI Search Specialist." />
+  <title>Lab — Musa Arradi · SEO & GEO Manager</title>
+  <meta name="description" content="Recursos prácticos sobre SEO técnico, estrategia, analítica, GEO y automatización. Por Musa Arradi, SEO & GEO Manager." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -16,11 +17,11 @@
   <meta property="og:title" content="Lab — Musa Arradi · SEO & AI Search" />
   <meta property="og:description" content="Artículos sobre SEO técnico, AI Search (GEO/AEO) y automatización de workflows." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://portfolio-musa-phi.vercel.app/blog.html" />
-  <meta property="og:image" content="https://portfolio-musa-phi.vercel.app/profile.webp" />
+  <meta property="og:url" content="https://www.musaarradi.es/blog.html" />
+  <meta property="og:image" content="https://www.musaarradi.es/profile.webp" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Lab — Musa Arradi · SEO & AI Search" />
-  <meta name="twitter:image" content="https://portfolio-musa-phi.vercel.app/profile.webp" />
+  <meta name="twitter:image" content="https://www.musaarradi.es/profile.webp" />
 
   <style>
     /* ── Blog page styles ───────────────────────────────── */
@@ -237,8 +238,10 @@
       <a href="index.html" class="nav-logo">Musa Arradi <span>SEO & AI Search</span></a>
       <ul class="nav-links" id="navLinks">
         <li><a href="index.html#experience">Experiencia</a></li>
+        <li><a href="casos-de-exito.html">Casos de éxito</a></li>
         <li><a href="projects.html">Proyectos</a></li>
-        <li><a href="blog.html" class="active">Lab</a></li>
+        <li><a href="estrategia.html">Estrategia</a></li>
+        <li><a href="blog.html" class="active" aria-current="page">Lab</a></li>
         <li class="nav-cta"><a href="index.html#contact">Contacto</a></li>
       </ul>
       <button class="hamburger" id="hamburger" aria-label="Abrir menú">
@@ -302,7 +305,7 @@
             <span>Próximamente</span>
           </div>
           <div class="article-title">Auditoría de enlazado interno: el activo SEO más infrautilizado</div>
-          <p class="article-excerpt">El enlazado interno sigue siendo uno de los palancas de mayor ROI en SEO técnico. Aprende a auditarlo y optimizarlo correctamente.</p>
+          <p class="article-excerpt">El enlazado interno sigue siendo una de las palancas de mayor ROI en SEO técnico. Aprende a auditarlo y optimizarlo correctamente.</p>
           <span class="article-read">Próximamente</span>
         </div>
 
@@ -324,7 +327,7 @@
             <span>Próximamente</span>
           </div>
           <div class="article-title">AEO: Optimización para motores de respuesta basados en IA</div>
-          <p class="article-excerpt">Answer Engine Optimization (AEO) aplicado: cómo estructurar FAQ, datos estructurados y entidades para dominar las respuestas de IA.</p>
+          <p class="article-excerpt">Answer Engine Optimization (AEO) aplicado: cómo estructurar FAQ, datos estructurados y entidades para facilitar la comprensión y evaluar la visibilidad en respuestas de IA.</p>
           <span class="article-read">Próximamente</span>
         </div>
 
@@ -348,15 +351,11 @@
         <p class="cs-text">Ya puedes explorar los recursos publicados. Iré añadiendo nuevos tutoriales, playbooks y experimentos aplicados sobre SEO técnico, AI Search y automatización.</p>
       </div>
 
-      <!-- Newsletter -->
+      <!-- Contacto editorial -->
       <div class="newsletter fi">
-        <h3>Recibe nuevos recursos de SEO &amp; AI Search</h3>
-        <p>Tutoriales, playbooks y experimentos aplicados. Sin ruido, solo contenido útil.</p>
-        <form class="newsletter-form" onsubmit="handleSubscribe(event)">
-          <input type="email" class="newsletter-input" id="newsletter-email" placeholder="tu@email.com" required />
-          <button type="submit" class="btn btn-primary">Avisarme</button>
-        </form>
-        <p class="newsletter-note" id="newsletter-msg">Actualizaciones ocasionales. Sin spam. Baja en cualquier momento.</p>
+        <h3>¿Tienes una pregunta sobre SEO?</h3>
+        <p>Comparto recursos y aprendizajes sobre estrategia, SEO técnico, analítica y automatización.</p>
+        <a href="index.html#contact" class="btn btn-primary">Contactar</a>
       </div>
 
       <!-- Topics preview -->
@@ -400,9 +399,7 @@
     </div>
   </section>
 
-  <footer class="site-footer">
-    <p>© 2026 Musa Arradi · <a href="index.html">Home</a> · <a href="projects.html">Proyectos</a> · <a href="blog.html">Lab</a> · Barcelona</p>
-  </footer>
+  <footer class="site-footer"><p>© 2026 Musa Arradi · <a href="index.html">Inicio</a> · <a href="casos-de-exito.html">Casos de éxito</a> · <a href="projects.html">Proyectos</a> · <a href="estrategia.html">Estrategia</a> · <a href="blog.html">Lab</a> · Barcelona</p></footer>
 
   <script>
     // Nav
@@ -434,17 +431,6 @@
       });
     });
 
-    // Newsletter
-    function handleSubscribe(e) {
-      e.preventDefault();
-      const msg = document.getElementById('newsletter-msg');
-      const btn = e.target.querySelector('button');
-      btn.textContent = '¡Suscrito! ✓';
-      btn.disabled = true;
-      btn.style.background = '#16a34a';
-      msg.textContent = 'Gracias. Te avisaremos cuando publiquemos nuevos recursos.';
-      msg.style.color = '#16a34a';
-    }
   </script>
 </body>
 </html>

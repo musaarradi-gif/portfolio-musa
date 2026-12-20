@@ -581,3 +581,101 @@ hr.divider {
     gap: 32px;
   }
 }
+
+/* ─── Portfolio evidence & strategy ─────────────────────────── */
+.nav-logo { white-space: nowrap; flex-shrink: 0; }
+.nav-links { gap: 1px; }
+.nav-links a { white-space: nowrap; padding-inline: 9px; }
+.nav-links .nav-cta a { padding-inline: 12px; }
+.skip-link { position: fixed; top: -80px; left: 16px; padding: 10px 16px; background: var(--ink); color: white; z-index: 999; border-radius: 6px; }
+.skip-link:focus { top: 8px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.proof-content { padding-top: 40px; padding-bottom: 80px; }
+.proof-home { background: var(--surface); padding: 70px 0; }
+.proof-home-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 24px; }
+.proof-breadcrumb { display: flex; flex-wrap: wrap; gap: 8px; font-size: 13px; margin-bottom: 20px; color: var(--muted); }
+.proof-breadcrumb a { color: var(--muted); text-decoration: none; }
+.proof-breadcrumb a:hover { text-decoration: underline; }
+.proof-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin-bottom: 24px; align-items: stretch; }
+.proof-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.proof-card { display: flex; flex-direction: column; min-width: 0; min-height: 100%; padding: 26px; gap: 15px; box-shadow: var(--shadow-sm); }
+.proof-card:hover { transform: none; }
+.proof-card h2, .proof-card h3 { font-size: 21px; line-height: 1.25; letter-spacing: -.025em; color: var(--ink); }
+.proof-card p { color: var(--muted); font-size: 14px; line-height: 1.7; }
+.proof-kicker { font-size: 12px; font-weight: 650; color: var(--accent-dark); letter-spacing: .01em; }
+.proof-tags { display: flex; gap: 7px; flex-wrap: wrap; }
+.proof-link { align-self: flex-start; margin-top: auto; }
+.proof-metrics { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 20px 0 24px; }
+.proof-metrics > div, .proof-kpis > div { background: var(--accent-soft); border: 1px solid var(--accent-mid); border-radius: var(--r-md); padding: 18px; min-width: 0; }
+.proof-metrics dt, .proof-kpis dt { font-size: 12px; color: var(--accent-dark); font-weight: 700; }
+.proof-metrics dd { font-size: clamp(25px, 4vw, 37px); font-weight: 800; letter-spacing: -.04em; font-variant-numeric: tabular-nums; color: var(--ink); margin-top: 4px; line-height: 1.15; }
+.proof-metrics small, .proof-kpis small { display: block; color: var(--muted); font-size: 12px; line-height: 1.45; margin-top: 7px; }
+.proof-card .proof-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; margin: 0; }
+.proof-card .proof-metrics > div { padding: 12px; border-radius: 10px; }
+.proof-card .proof-metrics dd { font-size: 27px; }
+.proof-intro { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 26px; align-items: stretch; margin-bottom: 20px; }
+.proof-intro p { margin: 14px 0; color: var(--ink-2); line-height: 1.75; }
+.proof-stat-box { border: 1px solid var(--border); background: var(--surface); padding: 24px; border-radius: var(--r-md); display: flex; flex-direction: column; justify-content: center; gap: 4px; box-shadow: var(--shadow-sm); }
+.proof-stat-box strong { font-size: clamp(27px, 4vw, 42px); letter-spacing: -.04em; color: var(--accent-dark); line-height: 1.2; }
+.proof-stat-box span { font-size: 15px; font-weight: 700; }
+.proof-stat-box p { font-size: 14px; color: var(--muted); margin: 4px 0 0; }
+.proof-panel, .roadmap-phase { padding: 28px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-md); margin-top: 18px; }
+.proof-panel h2, .roadmap-phase h2 { font-size: 22px; line-height: 1.25; letter-spacing: -.025em; margin-bottom: 12px; }
+.proof-panel > p { line-height: 1.75; color: var(--ink-2); margin: 12px 0; }
+.proof-panel > p:last-child { margin-bottom: 0; }
+.proof-list { list-style: none; padding: 0; display: grid; gap: 12px; }
+.proof-list li { position: relative; padding-left: 20px; color: var(--ink-2); line-height: 1.7; }
+.proof-list li::before { content: ''; position: absolute; left: 1px; top: 10px; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
+.proof-note { font-size: 13px !important; color: var(--muted) !important; line-height: 1.65 !important; }
+.proof-chart { margin: 20px 0; border: 1px solid var(--border); border-radius: 12px; background: var(--bg); padding: 20px; }
+.proof-chart figcaption { font-size: 14px; font-weight: 750; margin-bottom: 20px; }
+.proof-bars { display: grid; gap: 12px; }
+.proof-bar-row { display: grid; grid-template-columns: minmax(110px, 1fr) minmax(100px, 2.2fr) 64px; align-items: center; gap: 8px 12px; }
+.proof-bar-row > span { font-size: 13px; font-weight: 600; color: var(--ink-2); }
+.proof-bar-track { height: 12px; background: var(--accent-mid); border-radius: 99px; overflow: hidden; }
+.proof-bar { width: var(--v); height: 100%; background: var(--accent); border-radius: 99px; }
+.proof-bar-row strong { text-align: right; font-size: 14px; color: var(--accent-dark); font-variant-numeric: tabular-nums; }
+.proof-bar-row small { grid-column: 2 / 4; color: var(--muted); font-size: 12px; text-align: right; }
+.proof-chart .proof-note { border-top: 1px solid var(--border); padding-top: 12px; margin-top: 20px; }
+.proof-status { margin-top: 12px; border-left: 3px solid var(--accent); border-radius: 0 10px 10px 0; background: var(--accent-soft); color: var(--ink-2); padding: 15px 18px; font-size: 14px; line-height: 1.65; }
+.proof-callout { display: flex; justify-content: space-between; align-items: center; gap: 20px; background: var(--ink); border-radius: var(--r-md); padding: 27px; color: white; margin-top: 28px; }
+.proof-callout h2 { font-size: 20px; letter-spacing: -.02em; }
+.proof-callout p { color: #d3dae6; font-size: 14px; margin-top: 6px; max-width: 520px; }
+.proof-callout .btn { flex-shrink: 0; background: white; color: var(--ink); border-color: white; }
+.proof-callout .btn:hover { background: var(--accent-soft); color: var(--accent-dark); border-color: var(--accent-soft); }
+.proof-kpis { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.proof-kpis dd { color: var(--ink); font-size: 16px; font-weight: 750; line-height: 1.35; margin-top: 5px; }
+.roadmap-phase-head { display: flex; align-items: flex-start; gap: 16px; margin-bottom: 20px; }
+.roadmap-quarter { background: var(--accent); color: white; border-radius: 10px; padding: 9px 14px; font-weight: 800; font-size: 16px; }
+.roadmap-phase-head h2 { margin: 0 0 4px; }
+.roadmap-phase-head p { font-size: 14px; color: var(--muted); line-height: 1.55; }
+.roadmap-months { list-style: none; display: grid; gap: 0; }
+.roadmap-months li { display: grid; grid-template-columns: 80px minmax(0, 1fr); gap: 12px; padding: 15px 0; border-top: 1px solid var(--border-soft); color: var(--ink-2); font-size: 15px; line-height: 1.6; }
+.roadmap-month { font-weight: 700; color: var(--accent-dark); font-size: 13px; }
+.roadmap-gate { background: var(--bg); border: 1px solid var(--border); padding: 12px 14px; font-size: 13px; line-height: 1.6; color: var(--ink-2); border-radius: 8px; }
+@media (max-width: 880px) {
+  .nav-links { display: none; position: absolute; top: 60px; left: 0; right: 0; background: rgba(248,249,251,.98); border-bottom: 1px solid var(--border); flex-direction: column; align-items: stretch; padding: 16px 24px; gap: 4px; z-index: 199; }
+  .nav-links.open { display: flex; }
+  .nav-links a { padding: 10px 14px; width: 100%; }
+  .hamburger { display: flex; }
+}
+@media (max-width: 768px) {
+  .proof-grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .proof-content { padding-top: 26px; padding-bottom: 52px; }
+  .proof-home { padding: 56px 0; }
+}
+@media (max-width: 620px) {
+  .proof-grid, .proof-grid-3, .proof-intro, .proof-kpis { grid-template-columns: 1fr; }
+  .proof-metrics { grid-template-columns: 1fr; }
+  .proof-card, .proof-panel, .roadmap-phase, .proof-callout { padding: 20px; }
+  .proof-callout { flex-direction: column; align-items: flex-start; }
+  .proof-bar-row { grid-template-columns: minmax(0, 1fr) 58px; gap: 6px 10px; }
+  .proof-bar-row > span { grid-column: 1 / 3; }
+  .proof-bar-row small { grid-column: 1 / 3; }
+  .proof-chart { padding: 14px; }
+  .roadmap-months li { grid-template-columns: 62px minmax(0, 1fr); gap: 10px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .proof-card, .proof-link { transition: none; }
+}
