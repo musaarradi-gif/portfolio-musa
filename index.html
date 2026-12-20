@@ -1,223 +1,49 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Musa Arradi — SEO & GEO Manager | Estrategia y crecimiento orgánico</title>
-  <meta name="description" content="SEO & GEO Manager especializado en estrategia digital, SEO técnico, arquitectura web, posicionamiento local, contenidos, analítica y automatización." />
-  <link rel="canonical" href="https://www.musaarradi.es/" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
-  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-  <link rel="icon" href="favicon.png" type="image/png" />
-  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
-  <meta name="theme-color" content="#0f172a" />
-  <meta property="og:title" content="Musa Arradi — SEO & GEO Manager | Estrategia y crecimiento orgánico" />
-  <meta property="og:description" content="Gestión de estrategias SEO y GEO, SEO técnico, analítica y automatización orientadas a visibilidad y negocio." />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.musaarradi.es/" />
-  <meta property="og:image" content="https://www.musaarradi.es/profile.webp" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Musa Arradi — SEO & GEO Manager" />
-  <meta name="twitter:description" content="Estrategia SEO, arquitectura web, crecimiento orgánico, SEO local y GEO." />
-  <meta name="twitter:image" content="https://www.musaarradi.es/profile.webp" />
-
-  <style>
-    #hero{padding:140px 0 96px;background:var(--surface)}
-    .hero-inner{display:grid;grid-template-columns:1fr auto;gap:56px;align-items:center}
-    .hero-name{font-size:clamp(40px,6.5vw,56px);font-weight:800;letter-spacing:-.045em;line-height:1;margin-bottom:10px}
-    .hero-title{font-size:clamp(18px,2.6vw,22px);font-weight:650;color:var(--ink-2);margin-bottom:10px}
-    .hero-subtitle{font-size:15.5px;color:var(--muted);line-height:1.65;max-width:580px;margin-bottom:18px}
-    .hero-proof{font-size:13.5px;color:var(--muted);font-weight:500;line-height:1.55;max-width:650px;margin-bottom:28px}
-    .hero-cta{display:flex;gap:12px;flex-wrap:wrap}
-    .hero-badge{margin-bottom:22px}
-    .hero-photo{position:relative}.hero-photo-card{background:linear-gradient(160deg,#f0f4f8,#e8eef4);border:1px solid var(--border);border-radius:20px;padding:10px 10px 0;box-shadow:var(--shadow-md);overflow:hidden;width:230px}
-    .hero-photo-card img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:center top;display:block;border-radius:12px 12px 0 0}
-    .hero-photo-ring{position:absolute;inset:-8px;border:1.5px solid var(--border-soft);border-radius:26px;pointer-events:none}
-    #value{padding:76px 0;background:var(--bg)}.value-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.value-card{padding:28px 22px;height:100%}.value-index{font-size:11px;font-weight:800;color:var(--accent);letter-spacing:.12em;margin-bottom:14px}.value-title{font-size:17px;font-weight:800;line-height:1.25;margin-bottom:9px}.value-desc{font-size:13.5px;color:var(--muted);line-height:1.58}
-    #experience{background:var(--surface)}.exp-list{display:flex;flex-direction:column}.exp-item{display:grid;grid-template-columns:14px 1fr;gap:0 28px;padding:28px 0;border-bottom:1px solid var(--border-soft)}.exp-item:last-child{border-bottom:0}.exp-timeline{display:flex;flex-direction:column;align-items:center;padding-top:5px}.exp-dot{width:10px;height:10px;border-radius:50%;background:var(--border);outline:2px solid var(--border);outline-offset:2px;flex-shrink:0}.exp-item:first-child .exp-dot{background:var(--accent);outline-color:var(--accent-mid)}.exp-line{width:2px;flex:1;background:var(--border-soft);margin-top:7px}.exp-header{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:7px}.exp-company{font-size:16.5px;font-weight:800}.exp-role{font-size:13.5px;font-weight:500;color:var(--accent);margin-top:2px}.exp-dates{font-size:11.5px;font-weight:600;color:var(--muted);background:var(--pill-bg);border:1px solid var(--pill-border);padding:4px 10px;border-radius:99px;white-space:nowrap}.exp-context{display:inline-flex;font-size:11.5px;font-weight:700;color:var(--accent-dark);background:var(--accent-soft);border:1px solid var(--accent-mid);border-radius:99px;padding:3px 9px;margin-top:3px}.exp-bullets{list-style:none;display:flex;flex-direction:column;gap:5px;margin-top:10px}.exp-bullets li{font-size:14px;color:var(--ink-2);line-height:1.5;padding-left:16px;position:relative}.exp-bullets li:before{content:'';position:absolute;left:0;top:8px;width:5px;height:5px;background:var(--muted);border-radius:50%;opacity:.45}
-    #projects{background:var(--bg)}.projects-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-bottom:32px}.project-card{padding:27px 23px;display:flex;flex-direction:column;gap:11px}.project-num{font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--accent);text-transform:uppercase}.project-title{font-size:17px;font-weight:750;line-height:1.25}.project-desc{font-size:13.5px;color:var(--muted);line-height:1.6;flex:1}.project-impact{background:var(--accent-soft);border-radius:var(--r-sm);padding:9px 12px;font-size:13px;color:var(--accent-dark);font-weight:500;line-height:1.4}.projects-more{text-align:center}
-    #stack{background:var(--surface);padding:72px 0}.stack-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}.stack-group h3{font-size:15px;margin-bottom:12px}.stack-pills{display:flex;flex-wrap:wrap;gap:9px}
-    #about{background:var(--bg)}.about-inner{display:grid;grid-template-columns:1fr 1.4fr;gap:54px;align-items:start}.about-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-md);padding:26px;box-shadow:var(--shadow-sm)}.about-card-label{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}.about-metric{padding:10px 0;border-bottom:1px solid var(--border-soft)}.about-metric:last-child{border-bottom:0}.metric-label{font-size:13px;font-weight:700}.metric-value{font-size:12.5px;color:var(--muted);line-height:1.45;margin-top:2px}.about-text{font-size:15.5px;line-height:1.72;color:var(--ink-2);margin-top:12px}
-    #contact{background:var(--ink);padding:90px 0}.contact-inner{text-align:center;max-width:650px;margin:0 auto}.contact-eyebrow{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:16px;display:block}.contact-title{font-size:clamp(30px,5vw,44px);font-weight:800;letter-spacing:-.04em;color:#fff;line-height:1.08;margin-bottom:14px}.contact-sub{font-size:15px;color:rgba(255,255,255,.55);margin-bottom:34px;line-height:1.65}.contact-links{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-    @media(max-width:768px){#hero{padding:108px 0 70px}.hero-inner{grid-template-columns:1fr;text-align:center}.hero-photo{order:-1;display:flex;justify-content:center}.hero-photo-card{width:180px}.hero-photo-ring{display:none}.hero-subtitle,.hero-proof{margin-left:auto;margin-right:auto}.hero-cta{justify-content:center}.value-grid{grid-template-columns:1fr 1fr}.exp-timeline{display:none}.exp-item{grid-template-columns:1fr}.projects-grid{grid-template-columns:1fr}.stack-grid{grid-template-columns:1fr}.about-inner{grid-template-columns:1fr;gap:34px}}
-    @media(max-width:480px){.value-grid{grid-template-columns:1fr}}
-  </style>
-
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-R9F8MZWG87"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Musa Arradi · SEO Manager en Barcelona</title>
+  <meta name="description" content="SEO técnico, estrategia y crecimiento orgánico. Conoce Yogagenda y mi trabajo en las migraciones a Shopify y del portal de la UOC.">
+  <link rel="canonical" href="https://www.musaarradi.es/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Musa Arradi · SEO Manager en Barcelona">
+  <meta property="og:description" content="SEO técnico, estrategia y crecimiento orgánico. Conoce Yogagenda y mi trabajo en las migraciones a Shopify y del portal de la UOC.">
+  <meta property="og:url" content="https://www.musaarradi.es/">
+  <meta property="og:image" content="https://www.musaarradi.es/profile.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Musa Arradi · SEO Manager en Barcelona">
+  <meta name="twitter:description" content="SEO técnico, estrategia y crecimiento orgánico. Conoce Yogagenda y mi trabajo en las migraciones a Shopify y del portal de la UOC.">
+  <meta name="twitter:image" content="https://www.musaarradi.es/profile.webp">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  
+  
   <script>
-    window.dataLayer=window.dataLayer||[];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js',new Date());
-    gtag('config','G-R9F8MZWG87');
+    if (location.hostname === 'www.musaarradi.es' || location.hostname === 'musaarradi.es') {
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){window.dataLayer.push(arguments)}
+      gtag('js', new Date());
+      gtag('config', 'G-R9F8MZWG87');
+      const analytics = document.createElement('script');
+      analytics.async = true;
+      analytics.src = 'https://www.googletagmanager.com/gtag/js?id=G-R9F8MZWG87';
+      document.head.appendChild(analytics);
+    }
   </script>
 </head>
 <body>
-  <nav class="nav" id="navbar">
-    <div class="nav-inner">
-      <a href="index.html" class="nav-logo">Musa Arradi <span>SEO &amp; AI Search</span></a>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#experience">Experiencia</a></li>
-        <li><a href="casos-de-exito.html">Casos de éxito</a></li>
-        <li><a href="projects.html">Proyectos</a></li>
-        <li><a href="estrategia.html">Estrategia</a></li>
-        <li><a href="blog.html">Lab</a></li>
-        <li class="nav-cta"><a href="#contact">Contacto</a></li>
-      </ul>
-      <button class="hamburger" id="hamburger" aria-label="Abrir menú"><span></span><span></span><span></span></button>
-    </div>
-  </nav>
-
-  <section id="hero">
-    <div class="container">
-      <div class="hero-inner">
-        <div>
-          <div class="badge hero-badge">SEO &amp; GEO Manager · OptimoClick</div>
-          <h1 class="hero-name">Musa Arradi</h1>
-          <div class="hero-title">SEO &amp; GEO Manager · Estrategia y crecimiento orgánico</div>
-          <p class="hero-subtitle">Diseño y ejecuto estrategias SEO conectadas con los objetivos de negocio. Combino arquitectura web, contenidos, posicionamiento local, analítica y automatización para impulsar el crecimiento orgánico y la captación.</p>
-          <p class="hero-proof">Experiencia en agencia, in-house y proyectos propios · SEO técnico, migraciones y arquitectura escalable · Barcelona / remoto</p>
-          <div class="hero-cta">
-            <a href="casos-de-exito.html" class="btn btn-primary">Ver casos de éxito →</a>
-            <a href="projects.html" class="btn btn-secondary">Ver proyectos</a>
-            <a href="estrategia.html" class="btn btn-secondary">Ver roadmaps</a>
-            <a href="#contact" class="btn btn-ghost">Contactar</a>
-          </div>
-        </div>
-        <div class="hero-photo">
-          <div class="hero-photo-card"><img id="profile-img" src="profile.webp" alt="Musa Arradi, SEO &amp; GEO Manager" /></div>
-          <div class="hero-photo-ring"></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <hr class="divider" />
-
-  <section id="value">
-    <div class="container">
-      <div class="value-grid">
-        <article class="card value-card fi"><div class="value-index">01</div><h2 class="value-title">SEO técnico</h2><p class="value-desc">Migraciones, arquitectura, indexación, renderizado y enlazado interno con priorización por impacto, no por volumen de incidencias.</p></article>
-        <article class="card value-card fi" data-delay="1"><div class="value-index">02</div><h2 class="value-title">Estrategia y captación</h2><p class="value-desc">Investigación de demanda, estrategia de contenidos, SEO local y eCommerce. Conecto la visibilidad con la experiencia de usuario y la captación.</p></article>
-        <article class="card value-card fi" data-delay="2"><div class="value-index">03</div><h2 class="value-title">AI Search / GEO</h2><p class="value-desc">Monitorización de preguntas, menciones y citaciones por motor de IA. Análisis de fuentes, competencia y oportunidades de autoridad digital.</p></article>
-        <article class="card value-card fi" data-delay="3"><div class="value-index">04</div><h2 class="value-title">Automatización &amp; Data</h2><p class="value-desc">Integración de datos, APIs, MCP y automatización de auditorías, investigación y reporting, con revisión y priorización humana.</p></article>
-      </div>
-    </div>
-  </section>
-
-  <hr class="divider" />
-
-  <section id="results" class="proof-home"><div class="container"><div class="section-header"><span class="section-label">Experiencia aplicada</span><h2 class="section-title">Resultados y proyectos reales</h2><p class="section-subtitle">SEO para clientes de agencia, un producto propio y una colaboración local.</p></div><nav class="field-links" aria-label="Casos de agencia por sector">
-      <a href="casos/seo-juridico.html">Servicios jurídicos <span aria-hidden="true">→</span></a>
-      <a href="casos/seo-ecommerce.html">Ecommerce <span aria-hidden="true">→</span></a>
-      <a href="casos/seo-salud.html">Salud <span aria-hidden="true">→</span></a>
-      <a href="casos/seo-seguros.html">Seguros <span aria-hidden="true">→</span></a>
-    </nav>
-    <div class="proof-grid"><article class="card proof-card"><div class="proof-kicker">Proyecto propio · Resultado técnico verificado</div><h3>Yogagenda: de arquitectura SEO a producto digital</h3><p>Cómo migré la página de estudios de Barcelona y comprobé que la nueva URL concentraba las 2.440 impresiones de ambas direcciones en 28 días.</p><dl class="proof-metrics"><div><dt>URLs revisadas</dt><dd>425</dd><small>QA de datos estructurados</small></div><div><dt>Errores detectados</dt><dd>0</dd><small>En las pruebas realizadas</small></div></dl><div class="proof-tags"><span class="tech-pill">SEO técnico</span><span class="tech-pill">Arquitectura</span><span class="tech-pill">Producto digital</span></div><a class="btn btn-ghost proof-link" href="casos/yogagenda.html">Ver caso completo →</a></article><article class="card proof-card"><div class="proof-kicker">Colaboración · Proyecto en curso</div><h3>Yogaia BCN: SEO local y arquitectura de servicios</h3><p>Revisión de la presencia orgánica de un estudio de yoga, estructuración del contenido de formaciones y planteamiento de landings por intención.</p><p class="proof-note">Las tres páginas de formación ganaron un 73,6 % de impresiones y perdieron cuatro clics. El desglose por página muestra dónde intervenir.</p><div class="proof-tags"><span class="tech-pill">SEO local</span><span class="tech-pill">Contenidos</span><span class="tech-pill">SEO técnico</span></div><a class="btn btn-ghost proof-link" href="casos/yogaia.html">Ver caso completo →</a></article></div><div class="proof-home-actions"><a class="btn btn-primary" href="casos-de-exito.html">Ver todos los casos →</a><a class="btn btn-secondary" href="estrategia.html">Roadmaps SEO y GEO →</a></div></div></section><hr class="divider" />
-  <section id="experience">
-    <div class="container">
-      <div class="section-header fi">
-        <span class="section-label">Trayectoria</span>
-        <h2 class="section-title">Experiencia profesional</h2>
-        <p class="section-subtitle">Experiencia en agencia, equipos in-house, proyectos temporales y consultoría para cliente final y para otras agencias.</p>
-      </div>
-      <div class="exp-list">
-        <article class="exp-item fi">
-          <div class="exp-timeline"><div class="exp-dot"></div><div class="exp-line"></div></div>
-          <div><div class="exp-header"><div><div class="exp-company">OptimoClick · Agencia de Marketing Digital</div><div class="exp-role">SEO &amp; GEO Manager · Barcelona</div></div><div class="exp-dates">Oct 2026 – Actualidad</div></div><span class="exp-context">Jornada completa · Híbrido</span><ul class="exp-bullets"><li>Gestión de estrategias SEO y GEO para una cartera multisectorial: diagnóstico técnico, investigación de demanda, contenidos, autoridad y seguimiento del rendimiento.</li><li>Priorización de actuaciones, coordinación de proyectos y automatización de procesos de análisis y seguimiento mediante APIs, integraciones y herramientas SEO.</li></ul></div>
-        </article>
-        <article class="exp-item fi">
-          <div class="exp-timeline"><div class="exp-dot"></div><div class="exp-line"></div></div>
-          <div><div class="exp-header"><div><div class="exp-company">Universitat Oberta de Catalunya (UOC)</div><div class="exp-role">SEO Technical Specialist · Migración del portal corporativo · Barcelona</div></div><div class="exp-dates">May 2026 – Nov 2026</div></div><span class="exp-context">Proyecto temporal</span><ul class="exp-bullets"><li>SEO técnico end-to-end de la migración: arquitectura de la información, indexabilidad, redirecciones y preservación de autoridad en un portal de alto volumen.</li><li>Seguimiento del impacto orgánico con GSC, GA4 y Power BI, coordinando requisitos SEO con producto, contenido y plataforma.</li></ul></div>
-        </article>
-        <article class="exp-item fi">
-          <div class="exp-timeline"><div class="exp-dot"></div><div class="exp-line"></div></div>
-          <div><div class="exp-header"><div><div class="exp-company">DOKAI SEO &amp; AI IMPACTO</div><div class="exp-role">Colaboración de partners · derivación de oportunidades y proyectos puntuales</div></div><div class="exp-dates">May 2025 – Nov 2026</div></div><span class="exp-context">Cliente final · agencias</span><ul class="exp-bullets"><li>Relación de colaboración con dos líneas de servicio del mismo grupo: DOKAI SEO para cliente final y AI IMPACTO para agencias.</li><li>Derivación de oportunidades y apoyo puntual en proyectos SEO y GEO; el equipo gestiona el onboarding y la ejecución.</li></ul></div>
-        </article>
-        <article class="exp-item fi">
-          <div class="exp-timeline"><div class="exp-dot"></div><div class="exp-line"></div></div>
-          <div><div class="exp-header"><div><div class="exp-company">iLERNA</div><div class="exp-role">SEO Specialist · Organic Search &amp; AI Search · Barcelona</div></div><div class="exp-dates">Sep 2025 – May 2026</div></div><ul class="exp-bullets"><li>Definición y ejecución de estrategia SEO orientada a escala, autoridad y negocio; auditorías de arquitectura, indexabilidad y enlazado semántico.</li><li>Análisis de rendimiento con GSC y GA4 y trabajo de visibilidad en buscadores tradicionales y entornos generativos.</li></ul></div>
-        </article>
-        <article class="exp-item fi">
-          <div class="exp-timeline"><div class="exp-dot"></div><div class="exp-line"></div></div>
-          <div><div class="exp-header"><div><div class="exp-company">Bombonería Pons</div><div class="exp-role">SEO eCommerce · Shopify · Barcelona</div></div><div class="exp-dates">Proyecto temporal · etapa freelance</div></div><span class="exp-context">eCommerce Shopify</span><ul class="exp-bullets"><li>Trabajo SEO sobre Shopify coordinado con agencia externa y equipo interno de marketing, diseño, contenidos y PR.</li><li>Optimización SEO on-page y técnica, research y coordinación operativa mediante Slack y reuniones periódicas.</li></ul></div>
-        </article>
-        <article class="exp-item fi">
-          <div class="exp-timeline"><div class="exp-dot"></div><div class="exp-line"></div></div>
-          <div><div class="exp-header"><div><div class="exp-company">Freelance</div><div class="exp-role">SEO, SEM &amp; Data Specialist · Barcelona</div></div><div class="exp-dates">Mar 2023 – Sep 2025</div></div><ul class="exp-bullets"><li>Consultoría en SEO técnico, analítica y eCommerce para proyectos de servicios y tiendas online, transformando datos en acciones priorizadas por impacto.</li><li>Automatización de reporting, auditoría y research mediante scripts, no-code y herramientas de IA.</li></ul></div>
-        </article>
-        <article class="exp-item fi">
-          <div class="exp-timeline"><div class="exp-dot"></div><div class="exp-line"></div></div>
-          <div><div class="exp-header"><div><div class="exp-company">Opt Media</div><div class="exp-role">Técnico SEO · Barcelona</div></div><div class="exp-dates">Sep 2021 – Mar 2023</div></div><ul class="exp-bullets"><li>Gestión multiproyecto de SEO/SEM, análisis de datos y optimización continua de visibilidad, tráfico y conversión para clientes.</li></ul></div>
-        </article>
-        <article class="exp-item fi">
-          <div class="exp-timeline"><div class="exp-dot"></div></div>
-          <div><div class="exp-header"><div><div class="exp-company">Brave DMA · Digital Marketing Agency</div><div class="exp-role">Técnico SEO · Barcelona</div></div><div class="exp-dates">Ene 2020 – Sep 2021</div></div><ul class="exp-bullets"><li>SEO integral para cartera de PYMES: keyword research, auditorías técnicas, contenido semántico y linkbuilding.</li><li>Optimización de eCommerce en WordPress, PrestaShop y Amazon y reporting automatizado en Looker Studio.</li></ul></div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <hr class="divider" />
-
-  <section id="projects">
-    <div class="container">
-      <div class="section-header fi"><span class="section-label">Casos de uso</span><h2 class="section-title">Proyectos destacados</h2><p class="section-subtitle">Proyectos propios y sistemas de trabajo que conectan estrategia, arquitectura web, ejecución técnica y medición.</p></div>
-      <div class="projects-grid">
-        <article class="card project-card fi"><div class="project-num">Proyecto propio</div><h3 class="project-title">Yogagenda</h3><p class="project-desc">Directorio de yoga con arquitectura SEO, contenidos multilingües, captación de organizadores y automatización editorial.</p><div class="project-impact">Producto digital · WordPress · SEO internacional</div><a href="casos/yogagenda.html" class="btn btn-sm btn-ghost">Ver caso →</a></article>
-        <article class="card project-card fi"><div class="project-num">En desarrollo</div><h3 class="project-title">Mapa Pilates</h3><p class="project-desc">Directorio territorial de centros de pilates, con estructura por localidad y modalidad, taxonomías y modelo de crecimiento escalable.</p><div class="project-impact">SEO local · Arquitectura · Producto digital</div><a href="projects.html#p-pilates" class="btn btn-sm btn-ghost">Ver caso →</a></article>
-        <article class="card project-card fi"><div class="project-num">Metodología</div><h3 class="project-title">Auditorías SEO y GEO</h3><p class="project-desc">Diagnóstico técnico, análisis de demanda, visibilidad en IA y captación, con informes ejecutivos y evidencias trazables.</p><div class="project-impact">Priorización · Datos · Comunicación ejecutiva</div><a href="projects.html#p-audit" class="btn btn-sm btn-ghost">Ver caso →</a></article>
-      </div>
-      <div class="projects-more fi"><a href="projects.html" class="btn btn-secondary">Ver todos los proyectos →</a></div>
-    </div>
-  </section>
-
-  <hr class="divider" />
-
-  <section id="stack">
-    <div class="container">
-      <div class="section-header fi"><span class="section-label">Herramientas</span><h2 class="section-title">Stack &amp; Tooling</h2></div>
-      <div class="stack-grid fi">
-        <div class="stack-group"><h3>SEO &amp; Data</h3><div class="stack-pills"><span class="pill">GSC</span><span class="pill">GA4</span><span class="pill">Screaming Frog</span><span class="pill">Ahrefs</span><span class="pill">Semrush</span><span class="pill">Sistrix</span><span class="pill">Looker Studio</span><span class="pill">Power BI</span><span class="pill">PageSpeed Insights</span><span class="pill">Google Business Profile</span><span class="pill">GTM</span></div></div>
-        <div class="stack-group"><h3>Automation &amp; APIs</h3><div class="stack-pills"><span class="pill">n8n</span><span class="pill">Make</span><span class="pill">DataForSEO</span><span class="pill">APIs</span><span class="pill">MCPs</span><span class="pill">Python</span><span class="pill">Regex</span></div></div>
-        <div class="stack-group"><h3>CMS &amp; eCommerce</h3><div class="stack-pills"><span class="pill">WordPress</span><span class="pill">Shopify</span><span class="pill">PrestaShop</span><span class="pill">HTML</span><span class="pill">CSS</span><span class="pill">JavaScript</span><span class="pill">PHP</span><span class="pill">GitHub</span><span class="pill">Vercel</span></div></div>
-        <div class="stack-group"><h3>AI Search &amp; LLMs</h3><div class="stack-pills"><span class="pill">ChatGPT</span><span class="pill">Claude</span><span class="pill">Gemini</span><span class="pill">LLM Pulse</span><span class="pill">Perplexity</span><span class="pill">Monitorización de preguntas</span><span class="pill">Citaciones</span><span class="pill">Cuota de menciones</span></div></div>
-      </div>
-    </div>
-  </section>
-
-  <hr class="divider" />
-
-  <section id="about">
-    <div class="container">
-      <div class="about-inner">
-        <aside class="about-card fi"><div class="about-card-label">Cómo trabajo</div><div class="about-metric"><div class="metric-label">Agencia / partner</div><div class="metric-value">Integración con equipos y soporte SEO/GEO para otras agencias.</div></div><div class="about-metric"><div class="metric-label">Cliente final</div><div class="metric-value">Interlocución directa, priorización y conexión del SEO con negocio.</div></div><div class="about-metric"><div class="metric-label">In-house</div><div class="metric-value">Trabajo transversal con producto, contenido, plataforma y analítica.</div></div><div class="about-metric"><div class="metric-label">Barcelona / remoto</div><div class="metric-value">Trabajo en Barcelona con modalidad híbrida y colaboración en proyectos digitales.</div></div></aside>
-        <div class="fi"><span class="section-label">Sobre mí</span><h2 class="section-title">Criterio SEO antes que herramientas</h2><p class="about-text">Mi base profesional es el <strong>SEO</strong>. La programación, las APIs, la automatización y la IA son capas que utilizo para entender mejor los problemas, acelerar procesos y construir soluciones que puedan escalar.</p><p class="about-text">He trabajado desde varios ángulos: agencia, in-house, consultoría para cliente final y como partner técnico para otras agencias. Esa combinación me ayuda a adaptar el nivel de detalle, la prioridad y la comunicación a cada contexto.</p><p class="about-text">No mido el trabajo solo por rankings o clics: intento conectar cada decisión con <strong>visibilidad, captación, conversión y aprendizaje</strong>.</p><div style="margin-top:28px;display:flex;gap:12px;flex-wrap:wrap"><a href="#contact" class="btn btn-primary">Hablemos →</a><a href="projects.html" class="btn btn-secondary">Ver proyectos</a></div></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="contact">
-    <div class="container">
-      <div class="contact-inner fi"><span class="contact-eyebrow">Contacto</span><h2 class="contact-title">Hablemos</h2><p class="contact-sub">Si buscas un perfil SEO que combine estrategia, ejecución técnica, coordinación y visión de negocio, estaré encantado de conocer el proyecto.</p><div class="contact-links"><a href="mailto:musa.arradi@gmail.com" class="btn btn-white">musa.arradi@gmail.com</a><a href="https://www.linkedin.com/in/musa-arradi" target="_blank" rel="noopener" class="btn btn-light">LinkedIn</a><a href="tel:+34672926160" class="btn btn-light">672 926 160</a></div></div>
-    </div>
-  </section>
-
-  <footer class="site-footer"><p>© 2026 Musa Arradi · <a href="index.html">Inicio</a> · <a href="casos-de-exito.html">Casos de éxito</a> · <a href="projects.html">Proyectos</a> · <a href="estrategia.html">Estrategia</a> · <a href="blog.html">Lab</a> · Barcelona</p></footer>
-
-  <script>
-    const nav=document.getElementById('navbar');
-    window.addEventListener('scroll',()=>nav.classList.toggle('scrolled',window.scrollY>10),{passive:true});
-    const ham=document.getElementById('hamburger');
-    const links=document.getElementById('navLinks');
-    ham.addEventListener('click',()=>links.classList.toggle('open'));
-    links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
-    const obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target)}})},{threshold:.1});
-    document.querySelectorAll('.fi').forEach(el=>obs.observe(el));
-    const img=document.getElementById('profile-img');
-    if(img)img.onerror=()=>{img.parentElement.style.display='none'};
-  </script>
-</body>
-</html>
+ <a class="skip-link" href="#main">Saltar al contenido</a>
+ <nav id="navbar" class="nav" aria-label="Navegación principal"><div class="nav-inner">
+ <a href="/" class="nav-logo">Musa Arradi <span>SEO Manager</span></a>
+ <ul id="navLinks" class="nav-links"><li><a href="casos-de-exito.html">Casos SEO</a></li><li><a href="/#experience">Experiencia</a></li><li><a href="estrategia.html">Estrategia</a></li><li><a href="projects.html">Proyectos</a></li><li><a href="blog.html">Lab</a></li><li class="nav-cta"><a href="/#contact">Contacto</a></li></ul>
+ <button class="hamburger" id="hamburger" aria-controls="navLinks" aria-expanded="false" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+ </div></nav>
+ <main id="main"><header class="intro"><div class="container hero-flex"><div><div class="location">Barcelona &nbsp; / &nbsp; Estrategia orgánica</div><h1>Musa Arradi</h1><h2>SEO Manager especializado en estrategia, SEO técnico y crecimiento orgánico</h2><p>Coordino desarrollo, contenidos y analítica en proyectos de agencia y empresa. También diseño y gestiono Yogagenda, mi propio directorio.</p><div class="hero-actions"><a class="btn btn-primary" href="#projects">Ver casos SEO ↓</a><a href="Musa-Arradi-CV.pdf" class="cv" download>Descargar CV <small>PDF ↓</small></a></div></div><img class="portrait" src="profile.webp" width="763" height="763" alt="Musa Arradi" fetchpriority="high"></div></header><section class="band" id="projects"><div class="container"><span class="section-label">Trabajo seleccionado</span><h2 class="section-title">Proyectos destacados</h2><div class="proof-grid"><a class="card entry feature yoga" href="casos/yogagenda.html"><span class="eyebrow">01   /   Producto propio</span><h3>Yogagenda</h3><p>Diseñé un directorio de yoga en dos idiomas con filtros, fichas y un panel para organizadores. Audité 680 URL únicas del sitemap para validar su arquitectura.</p><strong>Explorar Yogagenda <span>→</span></strong></a><a class="card entry feature shop" href="proyecto-seo-migracion-ia-geo.html"><span class="eyebrow">02   /   SEO técnico</span><h3>De WooCommerce a Shopify</h3><p>Gestioné la migración de unas 1.200 URL. Cuando las rutas finales se desviaron del plan, trabajé con desarrollo para priorizar las páginas de mayor valor comercial.</p><strong>Ver la migración <span>→</span></strong></a></div><a href="casos/migracion-uoc.html" class="uoc-case"><span class="eyebrow">03 &nbsp; / &nbsp; Educación superior</span><h3>UOC · Migración del portal corporativo</h3><p>Coordiné los requisitos SEO con los equipos de producto, contenidos y plataforma de la Universitat Oberta de Catalunya para trasladar un gran volumen de URL.</p><strong>Ver la migración de la UOC →</strong></a><a class="more" href="casos-de-exito.html">Todos los casos SEO →</a></div></section><section class="band" id="experience"><div class="container"><span class="section-label">Trayectoria</span><h2 class="section-title">Experiencia profesional</h2><div class="career"><div><h3>Agencia, empresa y consultoría</h3><article class="job"><div><h4>OptimoClick</h4><b>SEO & GEO Manager</b><p>Gestiono una cartera multisectorial. Priorizo cambios técnicos y editoriales, coordino su ejecución y automatizo el seguimiento con APIs.</p></div><span class="dates">Oct 2026 – actualidad</span></article><article class="job"><div><h4>iLERNA</h4><b>SEO Specialist · Organic Search y AI Search</b><p>Trabajé la arquitectura, la indexabilidad y el enlazado de un portal educativo junto con el análisis de presencia en buscadores y asistentes de IA.</p></div><span class="dates">2025 – 2026</span></article><article class="job"><div><h4>Freelance</h4><b>SEO, SEM y analítica</b><p>Asesoré a tiendas y empresas de servicios. Automaticé auditorías, investigación de demanda e informes.</p></div><span class="dates">Mar 2023 – sep 2025</span></article><article class="job"><div><h4>Opt Media</h4><b>Técnico SEO</b><p>Gestioné proyectos de búsqueda orgánica y de pago, con seguimiento de tráfico y conversión.</p></div><span class="dates">Sep 2021 – mar 2023</span></article><article class="job"><div><h4>Brave DMA</h4><b>Técnico SEO</b><p>Desarrollé auditorías, contenidos y estrategias de enlaces para pymes y tiendas online.</p></div><span class="dates">Ene 2020 – sep 2021</span></article></div><div><h3>Proyectos temporales y colaboraciones</h3><article class="job"><div><h4>Universitat Oberta de Catalunya</h4><b>Especialista en SEO técnico · Proyecto temporal</b><p>Coordiné requisitos de migración con producto, contenidos y plataforma. Revisé arquitectura, redirecciones e indexación y seguí el impacto con Search Console, GA4 y Power BI.</p><a class="joblink" href="casos/migracion-uoc.html">Ver el proyecto de la UOC →</a></div><span class="dates">May – nov 2026</span></article><article class="job"><div><h4>DOKAI SEO y AI Impacto</h4><b>Colaboración puntual</b><p>Derivé oportunidades y presté apoyo puntual en SEO y GEO. El equipo de la agencia asumía la gestión y la ejecución de los proyectos.</p></div><span class="dates">May 2025 – nov 2026</span></article><article class="job"><div><h4>Bombonería Pons</h4><b>Proyecto de ecommerce · Shopify</b><p>Coordiné la optimización técnica y editorial con la agencia externa y los equipos de marketing, diseño y contenidos.</p></div><span class="dates">Etapa freelance</span></article></div></div><a href="Musa-Arradi-CV.pdf" class="cv" download>Descargar CV <small>PDF ↓</small></a></div></section><section class="band" id="strategy"><div class="container"><span class="section-label">Planificación</span><h2 class="section-title">Cómo organizo los primeros 12 meses</h2><p class="lede">Empiezo por aquello que impide vender, recibir una solicitud o publicar una ficha útil. El equipo y los recursos disponibles marcan qué puede esperar.</p><div class="plans"><a href="roadmaps/ecommerce.html"><b>Ecommerce ↗</b>Stock, margen y pedidos</a><a href="roadmaps/servicios.html"><b>Servicios ↗</b>Contactos cualificados</a><a href="roadmaps/directorios.html"><b>Directorios ↗</b>Oferta y activación</a></div><a class="more" href="estrategia.html">Comparar los tres planes →</a></div></section><section class="band" id="stack"><div class="container"><span class="section-label">Automatización e IA</span><h2 class="section-title">Qué automatizo y qué reviso yo</h2><p class="lede">Uso Python y APIs para agrupar consultas, detectar conflictos entre páginas y preparar propuestas de enlaces. Antes de aplicar cambios, compruebo la intención de búsqueda, el destino y el valor para el usuario.</p><a class="more" href="projects.html#p-toolkit">Ver herramientas y proyectos →</a></div></section><section class="band" id="lab"><div class="container"><span class="section-label">Lab</span><h2 class="section-title">Notas de trabajo</h2><div class="proof-grid"><a class="card entry " href="blog/geo-vs-seo-especialista-seo.html"><span class="eyebrow">GEO · Método de análisis</span><h3>¿Qué fuentes citan los asistentes de IA?</h3><p>Un protocolo para distinguir menciones, citas y visitas al sitio con una muestra repetible.</p><strong>Leer el método <span>→</span></strong></a><a class="card entry " href="blog/medir-trafico-ia-ga4.html"><span class="eyebrow">Analítica · GA4</span><h3>Cómo revisar las visitas desde asistentes de IA</h3><p>Qué compruebo antes de atribuir una sesión, una consulta o una venta a una respuesta generativa.</p><strong>Leer la guía <span>→</span></strong></a></div></div></section><section class="band" id="contact"><div class="container"><span class="section-label">Contacto</span><h2 class="section-title">Hablemos</h2><p>¿Buscas a alguien que coordine la estrategia SEO con producto y desarrollo?</p><div class="hero-actions"><a href="mailto:musa.arradi@gmail.com">musa.arradi@gmail.com</a><a href="https://www.linkedin.com/in/musa-arradi">LinkedIn ↗</a><a href="tel:+34672926160">672 926 160</a><a href="Musa-Arradi-CV.pdf" class="cv" download>Descargar CV <small>PDF ↓</small></a></div></div></section></main>
+ <footer class="site-footer"><p>© 2026 Musa Arradi · Barcelona · <a href="/">Inicio</a> · <a href="casos-de-exito.html">Casos SEO</a> · <a href="/#contact">Contacto</a> · <a href="Musa-Arradi-CV.pdf" download>CV en PDF ↓</a></p></footer>
+ <script src="portfolio.js" defer></script></body></html>

@@ -1,238 +1,49 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <link rel="canonical" href="https://www.musaarradi.es/blog/medir-trafico-ia-ga4.html" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Cómo medir el tráfico de Inteligencia Artificial en GA4 — Musa Arradi</title>
-  <meta name="description" content="Aprende a medir y analizar el tráfico web procedente de herramientas de IA como ChatGPT, Gemini o Perplexity en Google Analytics 4. Tutorial paso a paso para configurar GA4." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../styles.css" />
-  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
-  <link rel="icon" href="../favicon.png" type="image/png" />
-  <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
-  <meta name="theme-color" content="#0f172a" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cómo medir tráfico desde asistentes de IA en GA4 | Musa Arradi</title>
+  <meta name="description" content="Método para revisar fuentes de sesión y validar acciones de negocio en Analytics.">
+  <link rel="canonical" href="https://www.musaarradi.es/blog/medir-trafico-ia-ga4.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Cómo medir tráfico desde asistentes de IA en GA4 | Musa Arradi">
+  <meta property="og:description" content="Método para revisar fuentes de sesión y validar acciones de negocio en Analytics.">
+  <meta property="og:url" content="https://www.musaarradi.es/blog/medir-trafico-ia-ga4.html">
+  <meta property="og:image" content="https://www.musaarradi.es/profile.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cómo medir tráfico desde asistentes de IA en GA4 | Musa Arradi">
+  <meta name="twitter:description" content="Método para revisar fuentes de sesión y validar acciones de negocio en Analytics.">
+  <meta name="twitter:image" content="https://www.musaarradi.es/profile.webp">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
   
-  <meta property="og:title" content="Cómo medir el tráfico de Inteligencia Artificial en GA4 — Musa Arradi" />
-  <meta property="og:description" content="Aprende a medir y analizar el tráfico web procedente de herramientas de IA como ChatGPT, Gemini o Perplexity en Google Analytics 4. Tutorial paso a paso para configurar GA4." />
-  <meta property="og:type" content="article" />
-  <meta property="og:url" content="https://www.musaarradi.es/blog/medir-trafico-ia-ga4.html" />
-  <meta property="og:image" content="https://www.musaarradi.es/profile.webp" />
-  <meta name="twitter:card" content="summary_large_image" />
-
-  <style>
-    .article-content { padding: 64px 0 96px; }
-    .post-container { max-width: 720px; margin: 0 auto; }
-    .post-meta { display: flex; align-items: center; gap: 12px; margin-bottom: 24px; color: var(--muted); font-size: 14px; font-weight: 500; }
-    .post-cat { background: var(--accent-soft); color: var(--accent-dark); padding: 4px 10px; border-radius: 99px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; }
-    
-    .post-body h2 { font-size: 26px; font-weight: 800; color: var(--ink); margin: 40px 0 16px; letter-spacing: -0.02em; }
-    .post-body h3 { font-size: 20px; font-weight: 700; color: var(--ink); margin: 32px 0 12px; letter-spacing: -0.01em; }
-    .post-body p { font-size: 17px; line-height: 1.75; color: var(--ink-2); margin-bottom: 24px; }
-    .post-body strong { color: var(--ink); }
-    .post-body ul, .post-body ol { margin-bottom: 24px; padding-left: 20px; }
-    .post-body li { font-size: 17px; line-height: 1.75; color: var(--ink-2); margin-bottom: 12px; position: relative; padding-left: 10px; }
-    .post-body ul li { list-style: none; padding-left: 20px; }
-    .post-body ul li::before { content: ''; position: absolute; left: 0; top: 12px; width: 6px; height: 6px; background: var(--accent); border-radius: 50%; opacity: 0.6; }
-    
-    .post-body code { background-color: var(--surface); padding: 3px 6px; border-radius: 4px; font-family: monospace; font-size: 0.9em; border: 1px solid var(--border-soft); }
-    .post-body table { width: 100%; border-collapse: collapse; margin-top: 24px; margin-bottom: 32px; font-size: 15px; }
-    .post-body th, .post-body td { border: 1px solid var(--border); padding: 12px 16px; text-align: left; }
-    .post-body th { background-color: var(--surface); font-weight: 700; color: var(--ink); }
-    .post-body .highlight { background-color: rgba(234, 179, 8, 0.1); border-left: 4px solid #eab308; padding: 16px 20px; margin: 24px 0; border-radius: 0 8px 8px 0; }
-    .post-body .highlight p { margin-bottom: 0; font-size: 16px; }
-    
-    .post-body figure { margin: 0; padding: 0; }
-    .post-body img.post-img { width: 100%; height: auto; border: 1px solid var(--border); border-radius: 8px; margin: 24px 0 8px; display: block; box-shadow: var(--shadow-sm); }
-    .post-img-caption { text-align: center; font-size: 13.5px; color: var(--muted); margin-bottom: 32px; }
-    
-    .post-footer { margin-top: 64px; padding-top: 48px; border-top: 1px solid var(--border-soft); text-align: center; }
-  </style>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-R9F8MZWG87"></script>
+  
   <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-R9F8MZWG87');
+    if (location.hostname === 'www.musaarradi.es' || location.hostname === 'musaarradi.es') {
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){window.dataLayer.push(arguments)}
+      gtag('js', new Date());
+      gtag('config', 'G-R9F8MZWG87');
+      const analytics = document.createElement('script');
+      analytics.async = true;
+      analytics.src = 'https://www.googletagmanager.com/gtag/js?id=G-R9F8MZWG87';
+      document.head.appendChild(analytics);
+    }
   </script>
 </head>
 <body>
-
-  <!-- Navigation -->
-  <nav class="nav" id="navbar">
-    <div class="nav-inner">
-      <a href="../index.html" class="nav-logo">Musa Arradi <span>SEO & AI Search</span></a>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="../index.html#experience">Experiencia</a></li>
-        <li><a href="../casos-de-exito.html">Casos de éxito</a></li>
-        <li><a href="../projects.html">Proyectos</a></li>
-        <li><a href="../estrategia.html">Estrategia</a></li>
-        <li><a href="../blog.html" class="active" aria-current="page">Lab</a></li>
-        <li class="nav-cta"><a href="../index.html#contact">Contacto</a></li>
-      </ul>
-      <button class="hamburger" id="hamburger" aria-label="Abrir menú">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </nav>
-
-  <!-- Page Header -->
-  <div class="page-header">
-    <div class="container">
-      <div class="post-container">
-        <div class="post-meta">
-          <span class="post-cat">Analítica & Reporting</span>
-          <span>&middot;</span>
-          <span>13 de Abril, 2026</span>
-          <span>&middot;</span>
-          <span>8 min lectura</span>
-        </div>
-        <h1 style="font-size: clamp(32px, 6vw, 48px); line-height: 1.15;">Cómo medir el tráfico de Inteligencia Artificial en GA4: Tutorial Definitivo</h1>
-        <p style="font-size: 19px; margin-top: 20px; max-width: 100%;">Aprende a medir y analizar el tráfico web procedente de herramientas de IA como ChatGPT, Gemini o Perplexity en Google Analytics 4.</p>
-      </div>
-    </div>
-  </div>
-
-  <!-- MAIN CONTENT -->
-  <article class="article-content">
-    <div class="container">
-      <div class="post-container post-body">
-        
-        <h2>Introducción</h2>
-        <p>Actualmente, muchos usuarios acceden a páginas web a través de herramientas de Inteligencia artificial generativa como <strong>Gemini o ChatGPT</strong>, las cuales se han convertido en verdaderos motores de búsqueda que traen tráfico cualificado. Sin embargo, Google Analytics 4 (GA4) no es capaz de identificar este tráfico por defecto, <strong>incluyéndolo en el canal "Unassigned"</strong>.</p>
-        <p>Este tutorial te enseñará cómo configurar la herramienta para sacar esas visitas del cajón de sastre y generar diferentes informes para medir la calidad del tráfico, su propensión de compra e intentar identificar los términos de búsqueda.</p>
-        
-        <h2>Requisitos previos</h2>
-        <ul>
-            <li>Acceso con permisos para crear nuevas agrupaciones de canales y exploraciones en GA4.</li>
-            <li>Una <strong>expresión regular (Regex)</strong> que identifique a las herramientas de IA más habituales, la cual el autor proporciona en la descripción de su vídeo.</li>
-        </ul>
-
-        <h2>Paso a paso</h2>
-
-        <h3>Paso 1: Comprobar el tráfico de IA actual</h3>
-        <p>Antes de configurar nada, vamos a comprobar si ya estás recibiendo este tráfico oculto.</p>
-        <ol>
-            <li>Ve a la sección de Informes en GA4 y abre el informe de <strong>Adquisición de tráfico</strong>.</li>
-            <li>Cambia la dimensión principal a <strong>Fuente de la sesión (session source)</strong>.</li>
-            <li>En el buscador de la tabla, <strong>escribe términos como "Ai" o "gpt"</strong>.</li>
-            <li>Si ves fuentes como <code>perplexity</code> o <code>chatgpt</code>, significa que la herramienta no está preparada y tienes visitas perdiéndose en el canal <em>Unassigned</em>.</li>
-        </ol>
-
-        <figure>
-            <img src="images/ga4-trafico-ia-fuente-sesion.jpg" alt="Tabla con dimensión session source y búsqueda Ai. Fuentes como perplexity o chatgpt etiquetadas como Unassigned" class="post-img" loading="lazy">
-            <figcaption class="post-img-caption">Tabla con dimensión "session source" y búsqueda "Ai". Fuentes como perplexity o chatgpt etiquetadas como Unassigned.</figcaption>
-        </figure>
-
-        <h3>Paso 2: Crear una agrupación de canales personalizada</h3>
-        <p>Para que GA4 clasifique este tráfico automáticamente, debemos crear una nueva agrupación.</p>
-        <ol>
-            <li>Ve a la sección de <strong>Administración</strong>.</li>
-            <li>Entra en <strong>visualización de datos (Data display)</strong> y luego a la sección de <strong>Channel groups</strong>.</li>
-        </ol>
-
-        <figure>
-            <img src="images/ga4-channel-group-copiar.jpg" alt="Listado de grupos sobre Default Channel Group. Destacar opción Copiar para crear uno nuevo" class="post-img" loading="lazy">
-            <figcaption class="post-img-caption">Listado de grupos sobre Default Channel Group. Destacar opción "Copiar para crear uno nuevo".</figcaption>
-        </figure>
-
-        <ol start="3">
-            <li>Busca el canal por defecto y haz clic en <strong>Copiar para crear uno nuevo</strong>.</li>
-            <li>Nombra el nuevo grupo (por ejemplo: <code>default Channel grou including Ai Traffic</code>).</li>
-            <li>Haz clic para crear un nuevo canal y <strong>llámalo <code>Ai</code></strong>.</li>
-            <li>En las condiciones, apóyate en la dimensión <strong>Fuente</strong> y elige la opción <strong>partial matches regular expression</strong>.</li>
-            <li>Pega la expresión regular con las fuentes de IA (Gemini, Copilot, Perplexity o ChatGPT). Puedes usar esta expresión regular para agrupar tráfico procedente de herramientas de IA:
-                <div style="background-color: var(--surface); padding: 16px; border-radius: 8px; border: 1px solid var(--border); margin: 14px 0;">
-                    <code style="background: transparent; border: none; padding: 0; font-size: 15px; color: var(--ink); word-break: break-all;">.*(chatgpt\.com|openai\.com|claude\.ai|anthropic\.com|gemini\.google\.com|copilot\.microsoft\.com|microsoft365\.com|office\.com|perplexity\.ai|meta\.ai|grok\.com|x\.ai|poe\.com|you\.com|mistral\.ai).*</code>
-                </div>
-                <span style="font-size: 14px; color: var(--muted); display: block; margin-top: -4px; margin-bottom: 16px;"><em>Nota: Esta versión evita usar una coincidencia demasiado amplia como <code>.ai</code> y está pensada para capturar fuentes de tráfico de asistentes generativos y buscadores de IA más habituales. Puedes ampliar esta regex en el futuro con la aparición de nuevas fuentes.</em></span>
-            </li>
-            <li>Aplica, guarda el canal y la agrupación de canales.</li>
-        </ol>
-
-        <figure>
-            <img src="images/ga4-regex-canal-ia.jpg" alt="Formulario del canal Ai. Destacar: Selector Fuente, partial matches regular expression y la Regex pegada" class="post-img" loading="lazy">
-            <figcaption class="post-img-caption">Formulario del canal "Ai". Destacar: Selector "Fuente", "partial matches regular expression" y la Regex pegada.</figcaption>
-        </figure>
-
-        <h3>Paso 3: Crear una Exploración avanzada (Recomendado)</h3>
-        <p>Para hacer un análisis más en profundidad de este tráfico, es más práctico usar <strong>técnicas de exploración</strong>.</p>
-        <ol>
-            <li>Crea una exploración y añade un <strong>Segmento de tráfico de Inteligencia artificial</strong>.</li>
-            <li>Utiliza la dimensión de referencia de la página (indicada como <em>Pace referer</em> en el vídeo).</li>
-            <li>Selecciona la condición <strong>matches reg</strong> e incluye la expresión regular.</li>
-            <li>Al aplicar, verás automáticamente cuántos usuarios (ej. 62 usuarios) y eventos (ej. 372 eventos) cumplen con la condición.</li>
-        </ol>
-
-        <figure>
-            <img src="images/ga4-segmento-page-referrer.jpg" alt="Panel de configuración del Segmento. Destacar: Dimensión Pace referer, condición matches reg y sumario de usuarios" class="post-img" loading="lazy">
-            <figcaption class="post-img-caption">Panel de configuración del Segmento. Destacar: Dimensión "Pace referer", condición "matches reg" y sumario de usuarios.</figcaption>
-        </figure>
-
-        <h3>Paso 4: Analizar los datos de la IA</h3>
-        <p>Cruza el segmento creado con diferentes dimensiones métricas para generar informes avanzados:</p>
-        <ul>
-            <li><strong>Adquisición general:</strong> Añade métricas de volumen como usuarios, sesiones, <em>engagement rate</em> e interacciones de conversión.</li>
-            <li><strong>Páginas de destino:</strong> Este informe es muy relevante porque nos permite inferir cuáles son los términos de búsqueda que utilizaron, analizando en qué contenido aterrizaron (por ejemplo, un curso de BigQuery).</li>
-        </ul>
-
-        <figure>
-            <img src="images/ga4-paginas-destino-ia.jpg" alt="Tabla de páginas de destino. Destacar: URLs de cursos cruzadas con volumen de tráfico" class="post-img" loading="lazy">
-            <figcaption class="post-img-caption">Tabla de páginas de destino. Destacar: URLs de cursos (ej. BigQuery) cruzadas con volumen de tráfico.</figcaption>
-        </figure>
-
-        <ul>
-            <li><strong>Conversiones:</strong> Revisa qué eventos se están consiguiendo, fijándote si ya hay usuarios dejándote sus datos (evento <code>generate_lead</code>).</li>
-            <li><strong>Rutas de exploración:</strong> Utiliza este informe para entender cómo los usuarios navegan después de acceder, viendo qué eventos hacen, si hicieron scroll y cuántos clics necesitaron para generar un lead.</li>
-        </ul>
-
-        <figure>
-            <img src="images/ga4-rutas-exploracion-ia.jpg" alt="Rutas de exploración (Gráfico de árbol). Destacar: Navegación post-clic, eventos, scroll y generate_lead" class="post-img" loading="lazy">
-            <figcaption class="post-img-caption">Rutas de exploración (Gráfico de árbol). Destacar: Navegación post-clic, eventos, scroll y generate_lead.</figcaption>
-        </figure>
-
-        <h2>Errores comunes</h2>
-        <ul>
-            <li><strong>No crear una copia del Channel Group:</strong> Es importante dar a "Copiar para crear uno nuevo" para partir del canal por defecto.</li>
-            <li><strong>Asumir que GA4 lo mide solo:</strong> GA4 no es capaz de identificarlo por defecto y mete estas visitas en el cajón de sastre del <em>not provided</em> o <em>Unassigned</em> si no actualizas la configuración.</li>
-        </ul>
-
-        <hr>
-
-        <h2>Conclusión</h2>
-        <p>El tráfico procedente de Inteligencia Artificial va a seguir aumentando en el tiempo hasta convertirse en <strong>verdaderas alternativas a motores de búsqueda consolidados</strong> como Google o Bing. Configurar GA4 hoy para identificar este tráfico te permitirá enriquecer tus contenidos para una experiencia óptima dentro de estas nuevas herramientas.</p>
-
-        <div class="highlight">
-            <p><strong>⚠️ Nota de privacidad:</strong> Asegúrate siempre de cumplir con el GDPR/RGPD a la hora de procesar o guardar parámetros de tráfico de los usuarios.</p>
-        </div>
-
-        <h2>FAQ</h2>
-        <p><strong>¿Se pueden ver las palabras clave exactas que el usuario buscó en la IA?</strong><br>
-        La herramienta enmascara las búsquedas en el <em>not provided</em>, pero el informe de páginas de destino nos permite inferir los términos de búsqueda basándonos en el contenido donde aterriza el usuario.</p>
-
-        <div class="post-footer">
-          <p>¿Necesitas ayuda configurando la analítica de tu proyecto para entornos IA?</p>
-          <div style="margin-top: 24px;">
-            <a href="../index.html#contact" class="btn btn-primary">Contactar asesoría &rarr;</a>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </article>
-
-  <footer class="site-footer"><p>© 2026 Musa Arradi · <a href="../index.html">Inicio</a> · <a href="../casos-de-exito.html">Casos de éxito</a> · <a href="../projects.html">Proyectos</a> · <a href="../estrategia.html">Estrategia</a> · <a href="../blog.html">Lab</a> · Barcelona</p></footer>
-
-  <script>
-    const nav = document.getElementById('navbar');
-    window.addEventListener('scroll', () => nav.classList.toggle('scrolled', window.scrollY > 10), { passive: true });
-
-    const ham = document.getElementById('hamburger');
-    const links = document.getElementById('navLinks');
-    ham.addEventListener('click', () => links.classList.toggle('open'));
-  </script>
-</body>
-</html>
+ <a class="skip-link" href="#main">Saltar al contenido</a>
+ <nav id="navbar" class="nav" aria-label="Navegación principal"><div class="nav-inner">
+ <a href="/" class="nav-logo">Musa Arradi <span>SEO Manager</span></a>
+ <ul id="navLinks" class="nav-links"><li><a href="../casos-de-exito.html">Casos SEO</a></li><li><a href="/#experience">Experiencia</a></li><li><a href="../estrategia.html">Estrategia</a></li><li><a href="../projects.html">Proyectos</a></li><li><a href="../blog.html" class="active">Lab</a></li><li class="nav-cta"><a href="/#contact">Contacto</a></li></ul>
+ <button class="hamburger" id="hamburger" aria-controls="navLinks" aria-expanded="false" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+ </div></nav>
+ <main id="main"><header class="page-header"><div class="container"><div class="proof-breadcrumb"><a href="../blog.html">← Lab</a></div><span class="section-label">Analítica · Guía de trabajo</span><h1>Cómo revisar las visitas desde asistentes de IA en GA4</h1><p>Una respuesta puede mencionar una marca, enlazar una página o enviar una visita. Para medir ese último paso empiezo por identificar las sesiones que conservan una referencia reconocible.</p></div></header><div class="container proof-content"><section class="proof-panel"><h2>Mi secuencia de comprobación</h2><dl class="field-actions"><div><dt>Definir el periodo</dt><dd>Elijo semanas completas y guardo un informe de referencia antes de filtrar. Anoto cambios de consentimiento, dominio o etiquetado que puedan afectar a la comparación.</dd></div><div><dt>Revisar el origen</dt><dd>En una exploración de formato libre cruzo la fuente de la sesión con el medio de la sesión. Uso sesiones y sesiones con interacción. Inspecciono primero las fuentes reales para localizar los dominios que llegan al sitio.</dd></div><div><dt>Filtrar con precisión</dt><dd>Para aislar dos dominios de ejemplo aplicaría una coincidencia completa sobre la fuente de la sesión con <code>^(www[.])?(chatgpt[.]com|perplexity[.]ai)$</code>. Compruebo las filas incluidas y excluidas antes de ampliar la lista.</dd></div><div><dt>Comprobar la entrada</dt><dd>Añado la página de destino y reviso los eventos de contacto en esas sesiones. Si necesito investigar una redirección, inspecciono la referencia de página en el evento de entrada. Las referencias de páginas internas pueden cambiar durante la visita.</dd></div></dl></section><section class="proof-panel"><h2>Cómo evito atribuir ventas de más</h2><table class="matrix"><thead><tr><th scope="col">Señal</th><th scope="col">Lectura</th><th scope="col">Comprobación</th></tr></thead><tbody><tr><th scope="row">Fuente reconocida</th><td data-label="Lectura">Una sesión llegó con ese origen.</td><td data-label="Comprobación">Verificar que el dominio es legítimo y revisar el medio.</td></tr><tr><th scope="row">Clic de contacto</th><td data-label="Lectura">La persona inició una acción.</td><td data-label="Comprobación">Comprobar que el mensaje se recibió.</td></tr><tr><th scope="row">Solicitud aceptada</th><td data-label="Lectura">El equipo validó el interés.</td><td data-label="Comprobación">Deduplicar en el CRM y comprobar la atribución.</td></tr></tbody></table><p>Una visita sin referencia identificable queda fuera del recuento. Mantengo el tráfico directo separado y explico esta limitación al presentar el informe.</p></section><aside class="proof-callout"><div><h2>Antes del clic</h2><p>Cómo distinguir una cita de una mención.</p></div><a class="btn" href="geo-vs-seo-especialista-seo.html">Leer el método →</a></aside></div></main>
+ <footer class="site-footer"><p>© 2026 Musa Arradi · Barcelona · <a href="/">Inicio</a> · <a href="../casos-de-exito.html">Casos SEO</a> · <a href="/#contact">Contacto</a> · <a href="../Musa-Arradi-CV.pdf" download>CV en PDF ↓</a></p></footer>
+ <script src="../portfolio.js" defer></script></body></html>

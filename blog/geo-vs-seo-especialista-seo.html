@@ -1,142 +1,49 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <link rel="canonical" href="https://www.musaarradi.es/blog/geo-vs-seo-especialista-seo.html" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>GEO vs SEO: Cómo preparar tu contenido para la AI Search — Musa Arradi</title>
-  <meta name="description" content="Análisis de Generative Engine Optimization (GEO) y cómo adaptar las estrategias SEO tradicionales para motores de respuesta como ChatGPT o Perplexity." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../styles.css" />
-  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
-  <link rel="icon" href="../favicon.png" type="image/png" />
-  <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
-  <meta name="theme-color" content="#0f172a" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SEO y GEO · Cómo medir citas en IA | Musa Arradi</title>
+  <meta name="description" content="Protocolo de prueba para distinguir menciones, citas y referencias en asistentes de IA.">
+  <link rel="canonical" href="https://www.musaarradi.es/blog/geo-vs-seo-especialista-seo.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="SEO y GEO · Cómo medir citas en IA | Musa Arradi">
+  <meta property="og:description" content="Protocolo de prueba para distinguir menciones, citas y referencias en asistentes de IA.">
+  <meta property="og:url" content="https://www.musaarradi.es/blog/geo-vs-seo-especialista-seo.html">
+  <meta property="og:image" content="https://www.musaarradi.es/profile.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SEO y GEO · Cómo medir citas en IA | Musa Arradi">
+  <meta name="twitter:description" content="Protocolo de prueba para distinguir menciones, citas y referencias en asistentes de IA.">
+  <meta name="twitter:image" content="https://www.musaarradi.es/profile.webp">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
   
-  <meta property="og:title" content="GEO vs SEO: Cómo preparar tu contenido para la AI Search — Musa Arradi" />
-  <meta property="og:description" content="El auge de los motores de respuesta (ChatGPT, Perplexity) está redefiniendo el SEO tradicional. Aprende qué es el GEO y cómo prepararte." />
-  <meta property="og:type" content="article" />
-  <meta property="og:url" content="https://www.musaarradi.es/blog/geo-vs-seo-especialista-seo.html" />
-  <meta property="og:image" content="https://www.musaarradi.es/profile.webp" />
-  <meta name="twitter:card" content="summary_large_image" />
-
-  <style>
-    .article-content { padding: 64px 0 96px; }
-    .post-container { max-width: 720px; margin: 0 auto; }
-    .post-meta { display: flex; align-items: center; gap: 12px; margin-bottom: 24px; color: var(--muted); font-size: 14px; font-weight: 500; }
-    .post-cat { background: var(--accent-soft); color: var(--accent-dark); padding: 4px 10px; border-radius: 99px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; }
-    
-    .post-body h2 { font-size: 26px; font-weight: 800; color: var(--ink); margin: 40px 0 16px; letter-spacing: -0.02em; }
-    .post-body p { font-size: 17px; line-height: 1.75; color: var(--ink-2); margin-bottom: 24px; }
-    .post-body strong { color: var(--ink); }
-    .post-body ul { margin-bottom: 24px; padding-left: 20px; }
-    .post-body li { font-size: 17px; line-height: 1.75; color: var(--ink-2); margin-bottom: 12px; position: relative; list-style: none; padding-left: 20px; }
-    .post-body li::before { content: ''; position: absolute; left: 0; top: 12px; width: 6px; height: 6px; background: var(--accent); border-radius: 50%; opacity: 0.6; }
-    
-    .post-body blockquote { border-left: 4px solid var(--accent); padding: 20px 24px; background: var(--surface); border-radius: 0 12px 12px 0; margin: 32px 0; font-style: italic; color: var(--ink); font-size: 18px; }
-    
-    .post-footer { margin-top: 64px; padding-top: 48px; border-top: 1px solid var(--border-soft); text-align: center; }
-    .share-box { display: flex; justify-content: center; gap: 16px; margin-top: 24px; }
-  </style>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-R9F8MZWG87"></script>
+  
   <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-R9F8MZWG87');
+    if (location.hostname === 'www.musaarradi.es' || location.hostname === 'musaarradi.es') {
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){window.dataLayer.push(arguments)}
+      gtag('js', new Date());
+      gtag('config', 'G-R9F8MZWG87');
+      const analytics = document.createElement('script');
+      analytics.async = true;
+      analytics.src = 'https://www.googletagmanager.com/gtag/js?id=G-R9F8MZWG87';
+      document.head.appendChild(analytics);
+    }
   </script>
 </head>
 <body>
-
-  <!-- Navigation -->
-  <nav class="nav" id="navbar">
-    <div class="nav-inner">
-      <a href="../index.html" class="nav-logo">Musa Arradi <span>SEO & AI Search</span></a>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="../index.html#experience">Experiencia</a></li>
-        <li><a href="../casos-de-exito.html">Casos de éxito</a></li>
-        <li><a href="../projects.html">Proyectos</a></li>
-        <li><a href="../estrategia.html">Estrategia</a></li>
-        <li><a href="../blog.html" class="active" aria-current="page">Lab</a></li>
-        <li class="nav-cta"><a href="../index.html#contact">Contacto</a></li>
-      </ul>
-      <button class="hamburger" id="hamburger" aria-label="Abrir menú">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </nav>
-
-  <!-- Page Header -->
-  <div class="page-header">
-    <div class="container">
-      <div class="post-container">
-        <div class="post-meta">
-          <span class="post-cat">AI Search</span>
-          <span>&middot;</span>
-          <span>30 de Marzo, 2026</span>
-          <span>&middot;</span>
-          <span>5 min lectura</span>
-        </div>
-        <h1 style="font-size: clamp(32px, 6vw, 48px);">GEO vs SEO: Cómo preparar tu contenido para la búsqueda generativa</h1>
-        <p style="font-size: 19px; margin-top: 20px; max-width: 100%;">Los motores de respuesta están cambiando las reglas. El objetivo ya no es solo el clic, sino la citación.</p>
-      </div>
-    </div>
-  </div>
-
-  <!-- MAIN CONTENT -->
-  <article class="article-content">
-    <div class="container">
-      <div class="post-container post-body">
-        
-        <p>Durante la última década, el SEO ha consistido en entender qué quiere Google y optimizar para aparecer en el <strong>"Top 10"</strong>. Sin embargo, la llegada de los LLMs (Large Language Models) y los motores de respuesta como <strong>Perplexity, SearchGPT y Gemini</strong> está cambiando drásticamente el comportamiento del usuario.</p>
-        
-        <p>Estamos pasando del "Search Engine Optimization" al <strong>"Generative Engine Optimization" (GEO)</strong>. En este nuevo paradigma, el éxito no se mide solo por las impresiones o clics en una lista de enlaces azules, sino por la capacidad de tu contenido de ser la fuente de verdad que la IA cita en su respuesta.</p>
-
-        <h2>¿Qué es exactamente el GEO?</h2>
-        <p>El término GEO (acuñado recientemente por investigadores de Princeton y otras instituciones) se refiere a las técnicas para aumentar la visibilidad de los contenidos en los motores de búsqueda generativos. A diferencia del SEO tradicional, que prioriza factores como el PageRank y la prominencia de keywords, el GEO se centra en la <strong>comprensión semántica, la citación y la autoridad directa</strong>.</p>
-        
-        <blockquote>
-          "En la era de la IA Search, no compites por una posición, compites por ser el contexto que la IA utiliza para responder al usuario."
-        </blockquote>
-
-        <h2>3 Factores clave para optimizar en AI Search</h2>
-        
-        <p>Basado en mis experimentos recientes, estos son los pilares fundamentales que todo especialista SEO debería empezar a integrar hoy mismo:</p>
-        
-        <ul>
-          <li><strong>Citación y Referencias:</strong> Las IAs tienden a citar fuentes que presentan datos concretos, estadísticas y afirmaciones fáciles de verificar. Incluir bibliografía directa y fuentes externas de autoridad aumenta la probabilidad de ser seleccionado como referencia.</li>
-          <li><strong>Estructura FAQ y Directa:</strong> Los LLMs son excelentes extrayendo información estructurada. Usar formatos de pregunta-respuesta claros y directos (sin "paja" introductoria) ayuda a que los motores de respuesta identifiquen tu contenido como la mejor solución a una query específica.</li>
-          <li><strong>Autoridad de Entidad (E-E-A-T):</strong> La experiencia y la autoría real son más críticas que nunca. Las IAs buscan señales de que el contenido ha sido creado por un experto real con contexto histórico en el tema.</li>
-        </ul>
-
-        <h2>El futuro de la visibilidad orgánica</h2>
-        <p>¿Significa esto que el SEO ha muerto? <strong>Rotundamente no.</strong> Significa que el SEO se está volviendo más técnico y, a la vez, más humano. Los sitios web que sobrevivan serán aquellos que aporten un valor único que una IA no pueda replicar: datos propios, opiniones expertas y una arquitectura de información pensada para máquinas que "entienden" y no solo "rastrean".</p>
-        
-        <p>La clave es dejar de optimizar para el <em>algoritmo</em> y empezar a optimizar para la <em>comprensión</em>.</p>
-
-        <div class="post-footer">
-          <p>¿Quieres implementar un sistema SEO que sobreviva a la era de la IA?</p>
-          <div style="margin-top: 24px;">
-            <a href="../index.html#contact" class="btn btn-primary">Hablemos &rarr;</a>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </article>
-
-  <footer class="site-footer"><p>© 2026 Musa Arradi · <a href="../index.html">Inicio</a> · <a href="../casos-de-exito.html">Casos de éxito</a> · <a href="../projects.html">Proyectos</a> · <a href="../estrategia.html">Estrategia</a> · <a href="../blog.html">Lab</a> · Barcelona</p></footer>
-
-  <script>
-    const nav = document.getElementById('navbar');
-    window.addEventListener('scroll', () => nav.classList.toggle('scrolled', window.scrollY > 10), { passive: true });
-
-    const ham = document.getElementById('hamburger');
-    const links = document.getElementById('navLinks');
-    ham.addEventListener('click', () => links.classList.toggle('open'));
-  </script>
-</body>
-</html>
+ <a class="skip-link" href="#main">Saltar al contenido</a>
+ <nav id="navbar" class="nav" aria-label="Navegación principal"><div class="nav-inner">
+ <a href="/" class="nav-logo">Musa Arradi <span>SEO Manager</span></a>
+ <ul id="navLinks" class="nav-links"><li><a href="../casos-de-exito.html">Casos SEO</a></li><li><a href="/#experience">Experiencia</a></li><li><a href="../estrategia.html">Estrategia</a></li><li><a href="../projects.html">Proyectos</a></li><li><a href="../blog.html" class="active">Lab</a></li><li class="nav-cta"><a href="/#contact">Contacto</a></li></ul>
+ <button class="hamburger" id="hamburger" aria-controls="navLinks" aria-expanded="false" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+ </div></nav>
+ <main id="main"><header class="page-header"><div class="container"><div class="proof-breadcrumb"><a href="../blog.html">← Lab</a></div><span class="section-label">SEO y GEO · Diseño de prueba</span><h1>¿Qué fuentes citan los asistentes de IA?</h1><p>Para comparar respuestas necesito mantener estable la pregunta y registrar la fuente exacta. Este es mi protocolo de prueba para un directorio de actividades.</p></div></header><div class="container proof-content"><section class="proof-panel"><h2>Diseño de la muestra</h2><p>Seleccionaría 12 preguntas en español, cuatro por intención. Repetiría cada pregunta en dos asistentes en tres fechas separadas por una semana. El plan produciría 72 observaciones si todas las consultas devuelven respuesta.</p><table class="matrix"><thead><tr><th scope="col">Intención</th><th scope="col">Ejemplo de pregunta</th></tr></thead><tbody><tr><th scope="row">Descubrimiento</th><td data-label="Ejemplo de pregunta">¿Dónde puedo buscar talleres de yoga en Barcelona?</td></tr><tr><th scope="row">Comparación</th><td data-label="Ejemplo de pregunta">¿Cómo comparo dos retiros de fin de semana en Cataluña?</td></tr><tr><th scope="row">Decisión</th><td data-label="Ejemplo de pregunta">¿Qué información necesito antes de reservar un retiro?</td></tr></tbody></table></section><section class="proof-panel"><h2>Cómo recogería y evaluaría las respuestas</h2><dl class="field-actions"><div><dt>Mantener condiciones</dt><dd>Registro fecha, motor, modelo disponible, idioma, ubicación y acceso a búsqueda. Uso conversaciones nuevas y mantengo las preguntas idénticas. Documento errores y cambios de modelo.</dd></div><div><dt>Separar señales</dt><dd>Marco mención cuando aparece la marca y cita cuando la respuesta enlaza al dominio como fuente. Guardo la URL exacta y verifico si respalda la afirmación.</dd></div><div><dt>Comparar por intención</dt><dd>Calculo las respuestas con cita sobre las respuestas válidas por motor y tipo de pregunta. Informo de la base y de las respuestas excluidas. Una respuesta cuenta una sola vez aunque cite varias páginas del dominio.</dd></div><div><dt>Decidir qué cambiar</dt><dd>Si una fuente externa aporta fechas o condiciones que faltan en la ficha, contrasto esos datos con el organizador. Tras la actualización repito la muestra y conservo un grupo de páginas sin cambios.</dd></div></dl></section><section class="proof-panel"><h2>Qué se puede concluir</h2><p>La muestra describe esas preguntas y fechas. La variabilidad entre respuestas limita las conclusiones sobre el efecto de una edición. Para estudiar visitas o solicitudes necesito contrastar las referencias con analítica y registros del sitio.</p></section><aside class="proof-callout"><div><h2>Después del clic</h2><p>Cómo validar sesiones y acciones en GA4.</p></div><a class="btn" href="medir-trafico-ia-ga4.html">Leer la guía →</a></aside></div></main>
+ <footer class="site-footer"><p>© 2026 Musa Arradi · Barcelona · <a href="/">Inicio</a> · <a href="../casos-de-exito.html">Casos SEO</a> · <a href="/#contact">Contacto</a> · <a href="../Musa-Arradi-CV.pdf" download>CV en PDF ↓</a></p></footer>
+ <script src="../portfolio.js" defer></script></body></html>
